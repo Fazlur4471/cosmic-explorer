@@ -1,0 +1,110 @@
+body {
+  background: linear-gradient(to bottom, #1a1a3d, #2d1b4e);
+  min-height: 100vh;
+  background-image: url('https://www.transparenttextures.com/patterns/stardust.png'); /* Starry background */
+  background-size: cover;
+  font-family: 'Arial', sans-serif;
+}
+
+h1 {
+  font-family: 'Orbitron', sans-serif; /* Futuristic font */
+}
+
+.glow {
+  text-shadow: 0 0 10px rgba(107, 72, 255, 0.8), 0 0 20px rgba(107, 72, 255, 0.5);
+}
+
+.card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  background: rgba(40, 44, 52, 0.9); /* Slightly transparent background */
+}
+
+.holographic {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(107, 72, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.holographic:hover {
+  box-shadow: 0 0 15px rgba(107, 72, 255, 0.5);
+  border-color: rgba(107, 72, 255, 0.8);
+}
+
+.holographic::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(107, 72, 255, 0.2), transparent);
+  transition: 0.5s;
+}
+
+.holographic:hover::before {
+  left: 100%;
+}
+
+.btn-primary {
+  background-color: #6b48ff;
+  border-color: #6b48ff;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #5439cc;
+}
+
+.btn-success {
+  background-color: #48bb78;
+  border-color: #48bb78;
+  transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #3a9c62;
+}
+
+.list-group-item {
+  background-color: #2d3748;
+  color: white;
+  border-color: #4a5568;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+}
+
+.list-group-item button {
+  margin-left: 10px;
+}
+
+.form-control {
+  background-color: #2d3748;
+  color: white;
+  border-color: #4a5568;
+}
+
+.form-control:focus {
+  background-color: #2d3748;
+  color: white;
+  border-color: #6b48ff;
+  box-shadow: 0 0 5px rgba(107, 72, 255, 0.5);
+}
+
+.form-select {
+  background-color: #2d3748;
+  color: white;
+  border-color: #4a5568;
+}
+
+.form-select:focus {
+  background-color: #2d3748;
+  color: white;
+  border-color: #6b48ff;
+  box-shadow: 0 0 5px rgba(107, 72, 255, 0.5);
+}
